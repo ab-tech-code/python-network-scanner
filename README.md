@@ -124,7 +124,7 @@ Some scanning capabilities, particularly OS detection and MAC address discovery,
 
 Step 1: Clone the Repository
 
-git clone https://github.com/YOUR-USERNAME/python-network-scanner.git
+git clone https://github.com/ab-tech-code/python-network-scanner.git
 
 Step 2: Navigate to the Project Directory
 
@@ -308,7 +308,7 @@ Abacha (Ab-tech)
 
 Cybersecurity Enthusiast | Python Developer | Full-Stack Web Developer
 
-GitHub: https://github.com/YOUR-USERNAME
+GitHub: https://github.com/ab-tech-code
 
 ---
 
